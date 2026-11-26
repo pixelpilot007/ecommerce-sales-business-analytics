@@ -1,0 +1,55 @@
+{
+  "orders": {
+    "rows_before": 99441,
+    "exact_duplicates_removed": 0,
+    "rows_after": 99441,
+    "order_purchase_timestamp_unparsed": 0,
+    "order_approved_at_unparsed": 0,
+    "order_delivered_carrier_date_unparsed": 0,
+    "order_delivered_customer_date_unparsed": 0,
+    "order_estimated_delivery_date_unparsed": 0
+  },
+  "customers": {
+    "rows_before": 99441,
+    "exact_duplicates_removed": 0,
+    "rows_after": 99441
+  },
+  "order_items": {
+    "rows_before": 112650,
+    "exact_duplicates_removed": 0,
+    "rows_after": 112650,
+    "shipping_limit_date_unparsed": 0
+  },
+  "payments": {
+    "rows_before": 103886,
+    "exact_duplicates_removed": 0,
+    "rows_after": 103886
+  },
+  "reviews": {
+    "rows_before": 99224,
+    "exact_duplicates_removed": 0,
+    "rows_after": 99224,
+    "review_creation_date_unparsed": 0,
+    "review_answer_timestamp_unparsed": 0
+  },
+  "products": {
+    "rows_before": 32951,
+    "exact_duplicates_removed": 0,
+    "rows_after": 32951
+  },
+  "sellers": {
+    "rows_before": 3095,
+    "exact_duplicates_removed": 0,
+    "rows_after": 3095
+  },
+  "geolocation": {
+    "rows_before": 1000163,
+    "exact_duplicates_removed": 261831,
+    "rows_after": 738332
+  },
+  "category_translation": {
+    "rows_before": 71,
+    "exact_duplicates_removed": 0,
+    "rows_after": 71
+  }
+}
